@@ -1,0 +1,364 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="de"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;title&gt;FörderLotsePro | Fördermittel für Unternehmen&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1">*{margin:0;padding:0;box-sizing:border-box;}</p>
+<p class="p2"><br></p>
+<p class="p1">body{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family:'Inter',sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:#2b2b2b;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:#f4f7f8;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* NAV */</p>
+<p class="p1">nav{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:fixed;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:rgba(255,255,255,0.95);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:15px 10%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content:space-between;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow:0 2px 10px rgba(0,0,0,0.05);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>z-index:1000;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">nav a{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-decoration:none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:#2b2b2b;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-left:20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight:500;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* HERO */</p>
+<p class="p1">header{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>min-height:100vh;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:linear-gradient(135deg,#355c7d,#2a9d8f);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>justify-content:space-between;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:0 10%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap:40px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>max-width:600px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero h1{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:3em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom:20px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero p{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom:30px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:1.2em;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* IMAGE */</p>
+<p class="p1">.hero-img{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:relative;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero-img img{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:450px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow:0 15px 40px rgba(0,0,0,0.2);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Overlay Effekt */</p>
+<p class="p1">.hero-img::after{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content:"";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>top:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>left:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:linear-gradient(135deg, rgba(53,92,125,0.25), rgba(42,157,143,0.25));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:14px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.btn{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:#355c7d;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:14px 28px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:30px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-decoration:none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight:600;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* SECTION */</p>
+<p class="p1">section{padding:100px 10%;}</p>
+<p class="p1">h2{color:#355c7d;margin-bottom:20px;}</p>
+<p class="p2"><br></p>
+<p class="p1">.grid{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:grid;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>grid-template-columns:repeat(auto-fit,minmax(250px,1fr));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap:30px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.card{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:30px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow:0 5px 20px rgba(0,0,0,0.05);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition:0.3s;</p>
+<p class="p1">}</p>
+<p class="p1">.card:hover{transform:translateY(-6px);}</p>
+<p class="p2"><br></p>
+<p class="p1">/* IMAGE SECTION */</p>
+<p class="p1">.section-img{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>max-width:600px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top:30px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:12px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Fördercheck */</p>
+<p class="p1">.fc-wrapper{display:flex;justify-content:center;}</p>
+<p class="p1">.fc-card{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:40px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>max-width:650px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow:0 10px 30px rgba(0,0,0,0.08);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.fc-progress{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:#e5e7eb;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:6px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin:20px 0;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">#fc-bar{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:20%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:#2a9d8f;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:6px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition:0.4s;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.fc-step{display:none;}</p>
+<p class="p1">.fc-step:first-child{display:block;}</p>
+<p class="p2"><br></p>
+<p class="p1">input,select,textarea{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin:10px 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:6px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border:1px solid #ccc;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">button{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:#2a9d8f;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border:none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor:pointer;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.result-card{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top:20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:#f0fdf4;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* CTA */</p>
+<p class="p1">.cta{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:linear-gradient(135deg,#355c7d,#2a9d8f);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:60px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:12px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* FOOTER */</p>
+<p class="p1">footer{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:#355c7d;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:30px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* MOBILE */</p>
+<p class="p1">@media(max-width:900px){</p>
+<p class="p1">header{</p>
+<p class="p1">flex-direction:column;</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero-img img{</p>
+<p class="p1">width:100%;</p>
+<p class="p1">}</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;nav&gt;</p>
+<p class="p1">&lt;strong&gt;FörderLotsePro&lt;/strong&gt;</p>
+<p class="p1">&lt;div&gt;</p>
+<p class="p1">&lt;a href="#leistungen"&gt;Leistungen&lt;/a&gt;</p>
+<p class="p1">&lt;a href="#foerdercheck"&gt;Fördercheck&lt;/a&gt;</p>
+<p class="p1">&lt;a href="#kontakt"&gt;Kontakt&lt;/a&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;header&gt;</p>
+<p class="p1">&lt;div class="hero"&gt;</p>
+<p class="p1">&lt;h1&gt;Fördermittel strategisch nutzen&lt;/h1&gt;</p>
+<p class="p1">&lt;p&gt;Ich unterstütze kleine und mittelständische Unternehmen dabei, Fördergelder erfolgreich zu beantragen und nachhaltig zu nutzen.&lt;/p&gt;</p>
+<p class="p1">&lt;a href="#foerdercheck" class="btn"&gt;Förderpotenzial berechnen&lt;/a&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="hero-img"&gt;</p>
+<p class="p1">&lt;img src="https://images.unsplash.com/photo-1586281380342-1c2d1259f13a" alt="Frauen Beratung Schreibtisch mit Regal"&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section&gt;</p>
+<p class="p1">&lt;h2&gt;Über mich&lt;/h2&gt;</p>
+<p class="p1">&lt;p&gt;Als externe Fördermittel-Strategiepartnerin begleite ich Unternehmen strukturiert durch den gesamten Prozess – von der Analyse bis zur nachhaltigen Umsetzung.&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;img src="https://images.unsplash.com/photo-1552978705-ea97c5805b89" class="section-img" alt="Frauen Zusammenarbeit am Tisch"&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="leistungen"&gt;</p>
+<p class="p1">&lt;h2&gt;Leistungen&lt;/h2&gt;</p>
+<p class="p1">&lt;div class="grid"&gt;</p>
+<p class="p1">&lt;div class="card"&gt;&lt;h3&gt;Fördermittel-Analyse&lt;/h3&gt;&lt;p&gt;Identifikation passender Förderprogramme.&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;div class="card"&gt;&lt;h3&gt;Antrag und Abwicklung&lt;/h3&gt;&lt;p&gt;Begleitung durch den gesamten Prozess.&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;div class="card"&gt;&lt;h3&gt;Strategische Begleitung&lt;/h3&gt;&lt;p&gt;Langfristige Integration in Ihre Unternehmensstrategie.&lt;/p&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="foerdercheck"&gt;</p>
+<p class="p1">&lt;h2&gt;Fördercheck&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="fc-wrapper"&gt;</p>
+<p class="p1">&lt;div class="fc-card"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;p&gt;Berechnen Sie Ihr mögliches Förderpotenzial in wenigen Schritten.&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="fc-progress"&gt;</p>
+<p class="p1">&lt;div id="fc-bar"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;form id="leadForm"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="fc-step" id="step1"&gt;</p>
+<p class="p1">&lt;input name="unternehmen" placeholder="Unternehmen" required&gt;</p>
+<p class="p1">&lt;input name="email" placeholder="E-Mail" required&gt;</p>
+<p class="p1">&lt;button type="button" onclick="nextStep(2)"&gt;Weiter&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="fc-step" id="step2"&gt;</p>
+<p class="p1">&lt;select id="mitarbeiter"&gt;</p>
+<p class="p1">&lt;option value="1-9"&gt;1–9 Mitarbeiter&lt;/option&gt;</p>
+<p class="p1">&lt;option value="10-49"&gt;10–49 Mitarbeiter&lt;/option&gt;</p>
+<p class="p1">&lt;option value="50-249"&gt;50–249 Mitarbeiter&lt;/option&gt;</p>
+<p class="p1">&lt;option value="250+"&gt;250+ Mitarbeiter&lt;/option&gt;</p>
+<p class="p1">&lt;/select&gt;</p>
+<p class="p1">&lt;button type="button" onclick="nextStep(3)"&gt;Weiter&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="fc-step" id="step3"&gt;</p>
+<p class="p1">&lt;input id="teilnehmer" type="number" placeholder="Teilnehmer"&gt;</p>
+<p class="p1">&lt;select id="kursart"&gt;</p>
+<p class="p1">&lt;option value="2000"&gt;Digitalisierung&lt;/option&gt;</p>
+<p class="p1">&lt;option value="2500"&gt;Führungskräfteentwicklung&lt;/option&gt;</p>
+<p class="p1">&lt;option value="3000"&gt;KI / Data&lt;/option&gt;</p>
+<p class="p1">&lt;/select&gt;</p>
+<p class="p1">&lt;button type="button" onclick="nextStep(4)"&gt;Weiter&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="fc-step" id="step4"&gt;</p>
+<p class="p1">&lt;select id="pflicht"&gt;</p>
+<p class="p1">&lt;option value="nein"&gt;Keine Pflichtschulung&lt;/option&gt;</p>
+<p class="p1">&lt;option value="ja"&gt;Pflichtschulung&lt;/option&gt;</p>
+<p class="p1">&lt;/select&gt;</p>
+<p class="p1">&lt;button type="button" onclick="calculate()"&gt;Ergebnis anzeigen&lt;/button&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/form&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="result"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="cta"&gt;</p>
+<p class="p1">&lt;h2&gt;Nutzen Sie Ihre Förderpotenziale&lt;/h2&gt;</p>
+<p class="p1">&lt;p&gt;Starten Sie jetzt mit einem unverbindlichen Erstgespräch.&lt;/p&gt;</p>
+<p class="p1">&lt;a href="#kontakt" class="btn"&gt;Kontakt aufnehmen&lt;/a&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="kontakt"&gt;</p>
+<p class="p1">&lt;h2&gt;Kontakt&lt;/h2&gt;</p>
+<p class="p1">&lt;input placeholder="Name"&gt;</p>
+<p class="p1">&lt;input placeholder="E-Mail"&gt;</p>
+<p class="p1">&lt;textarea placeholder="Nachricht"&gt;&lt;/textarea&gt;</p>
+<p class="p1">&lt;button&gt;Absenden&lt;/button&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;footer&gt;</p>
+<p class="p1">&lt;p&gt;© 2026 FörderLotsePro – Fördermittelberatung für kleine und mittelständische Unternehmen&lt;/p&gt;</p>
+<p class="p1">&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">function nextStep(step){</p>
+<p class="p1">document.querySelectorAll(".fc-step").forEach(s=&gt;s.style.display="none");</p>
+<p class="p1">document.getElementById("step"+step).style.display="block";</p>
+<p class="p1">document.getElementById("fc-bar").style.width=(step*25)+"%";</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function calculate(){</p>
+<p class="p1">let size=document.getElementById("mitarbeiter").value;</p>
+<p class="p1">let participants=document.getElementById("teilnehmer").value||1;</p>
+<p class="p1">let cost=document.getElementById("kursart").value;</p>
+<p class="p1">let rate=0;</p>
+<p class="p2"><br></p>
+<p class="p1">if(size==="1-9"){rate=1}</p>
+<p class="p1">else if(size==="10-49"){rate=0.5}</p>
+<p class="p1">else if(size==="50-249"){rate=0.4}</p>
+<p class="p1">else{rate=0.25}</p>
+<p class="p2"><br></p>
+<p class="p1">let result=participants*cost*rate;</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("result").innerHTML=</p>
+<p class="p1">"&lt;div class='result-card'&gt;&lt;h3&gt;Mögliche Förderung:&lt;/h3&gt;&lt;h2&gt;"+Math.round(result).toLocaleString()+" €&lt;/h2&gt;&lt;/div&gt;";</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
